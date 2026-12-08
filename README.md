@@ -1,5 +1,7 @@
 # Group 17 · Student Dropout Early-Warning App
 
+**Live app:** https://group17-student-dropout.streamlit.app
+
 Streamlit app for the MSc ML Week 4 deliverable. It loads the Week 3 best model
 (tuned Gradient Boosting inside the Week 2 pipeline), takes one student's data,
 predicts Dropout / Enrolled / Graduate and explains the dropout probability with
