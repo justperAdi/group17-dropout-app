@@ -15,6 +15,15 @@ a SHAP waterfall plot.
 | `model.joblib` | Saved pipeline + SHAP background + demo students (CV macro-F1 0.7164, test 0.7066) |
 | `data.csv` | UCI dataset 697 (*Predict Students' Dropout and Academic Success*, CC BY 4.0) |
 
+## Notebooks
+
+| Notebook | Content |
+|---|---|
+| `Group17_Week2_FeatureEngineering.ipynb` | Week 2: variance & correlation analysis, feature engineering, feature selection (SelectKBest k=25), PCA / t-SNE, final sklearn pipeline |
+| `Group17_Week3_Modelling.ipynb` | Week 3: Logistic Regression baseline, tuned Random Forest, Gradient Boosting, XGBoost with early stopping; model comparison, confusion matrix, SHAP |
+
+To reproduce: `pip install -r requirements.txt xgboost shap`, open the Week 3 notebook and run all cells (`data.csv` must be in the same folder).
+
 ## Run locally
 
 ```bash
